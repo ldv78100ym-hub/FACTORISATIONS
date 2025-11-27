@@ -198,6 +198,25 @@
             .controls { flex-direction: column; }
             button, select { width: 100%; }
         }
+		/* STYLE DU BOUTON AJOUTÉ */
+        .btn-retour-ressources {
+            display: inline-block;
+            padding: 10px 15px;
+            background-color: #f8f9fa; /* Fond clair pour le contraste */
+            color: #333; /* Texte sombre */
+            text-decoration: none; /* Enlève le soulignement */
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 10px;
+            border: 1px solid #ced4da;
+            transition: background-color 0.3s;
+            font-size: 1em;
+        }
+
+        .btn-retour-ressources:hover {
+            background-color: #e2e6ea;
+        }
+        /* FIN STYLE BOUTON AJOUTÉ */
     </style>
 </head>
 <body>
@@ -206,6 +225,9 @@
             <h1>🧩 Générateur de Factorisations</h1>
             <p>Facteur commun & Identités remarquables</p>
 	        <p><b>Auteur : Yann Merdy (yann.merdy@gmail.com)</b></p>
+			<a href="https://ldv78100ym-hub.github.io/HOME/" class="btn-retour-ressources">
+            ⬅️ Retour ressources
+        </a>
             <button id="date-btn">26 novembre 2025</button>
         </header>
 
@@ -832,3 +854,4 @@
     </script>
 </body>
 </html>
+
